@@ -13,7 +13,7 @@ st.markdown(
     """
 Modelo baseado na **equação do movimento do sistema respiratório**:
 
-Pulmão (compartimento 1):
+Pulmão:
 """
 )
 
@@ -21,9 +21,8 @@ st.latex(r"P(t) = E\,V(t) + R\,\dot V(t) + \mathrm{PEEP}")
 
 st.markdown(
     """
-Extensão para **dois compartimentos em paralelo** (pulmão + fístula):
 
-Fístula (compartimento 2):
+Fístula:
 """
 )
 
@@ -128,4 +127,5 @@ ax3.set_ylabel("Pressão (cmH₂O)")
 ax3.legend()
 
 st.pyplot(fig3)
+
 
