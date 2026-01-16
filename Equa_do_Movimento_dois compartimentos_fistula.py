@@ -108,7 +108,8 @@ with col2:
     fig2, ax2 = plt.subplots(figsize=(6, 5))
 
     ax2.plot(t, P_sem_fistula, label="Sem fístula", alpha=0.6)
-    ax2.plot(t, P_com_fistula, label="Com fístula", linewidth=2)
+    if fistula:
+        ax2.plot(t, P_com_fistula, label="Com fístula", linewidth=2)
 
     ax2.set_xlabel("Tempo (s)")
     ax2.set_ylabel("Pressão (cmH₂O)")
@@ -120,9 +121,11 @@ st.subheader("Curva Pressão x Volume")
 
 fig3, ax3 = plt.subplots(figsize=(7, 4))
 ax3.plot(V, P_sem_fistula, label="Sem fístula", alpha=0.6)
-ax3.plot(V, P_com_fistula, label="Com fístula")
+if fistula:
+    ax3.plot(V, P_com_fistula, label="Com fístula")
 ax3.set_xlabel("Volume (L)")
 ax3.set_ylabel("Pressão (cmH₂O)")
 ax3.legend()
 
 st.pyplot(fig3)
+
